@@ -1,0 +1,36 @@
+{
+  "name": "sharpen",
+  "version": "1.0.0",
+  "description": "Rewrites a rough prompt in any language into a clear English one, in your prompt box and on your clipboard, before you send it",
+  "author": {
+    "name": "Maxime Beretvas",
+    "url": "https://github.com/mberetvas"
+  },
+  "homepage": "https://github.com/mberetvas/sharpen#readme",
+  "repository": "https://github.com/mberetvas/sharpen",
+  "license": "MIT",
+  "keywords": [
+    "prompt",
+    "prompt-engineering",
+    "rewrite",
+    "translate",
+    "mod"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.333"
+  },
+  "userConfig": {
+    "model": {
+      "type": "string",
+      "title": "Model",
+      "description": "Model that rewrites the prompt",
+      "default": "claude-sonnet-5-6"
+    },
+    "window": {
+      "type": "number",
+      "title": "Recent messages",
+      "description": "How many of the newest conversation messages the rewrite reads (text only, no tool calls or results); 0 for none",
+      "default": 20
+    }
+  }
+}

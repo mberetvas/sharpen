@@ -1,0 +1,14 @@
+{
+  "name": "mberetvas",
+  "description": "sharpen, a Claude Code mod that rewrites your prompts before you send them",
+  "owner": {
+    "name": "Maxime Beretvas"
+  },
+  "plugins": [
+    {
+      "name": "sharpen",
+      "source": "./sharpen",
+      "description": "Rewrites a rough prompt in any language into a clear English one, in your prompt box and on your clipboard, before you send it"
+    }
+  ]
+}
