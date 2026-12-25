@@ -12,7 +12,15 @@
 
 Type `/sharpen` and your draft, in any language. The rewrite, always in English,
 lands in your prompt box and on your clipboard. Nothing is sent for you: read it,
-edit it, then press Enter. The rewrite takes no turn in your conversation.
+edit it, then press Enter.
+
+- **It uses your current session as context.** The recent conversation and your
+  project's `CLAUDE.md` and `AGENTS.md` fill in what your draft leaves out, such as
+  what "it" refers to. See [what it reads](#privacy-and-access).
+- **The rewrite stays out of your session's context.** Its rules, the context it reads
+  and its reply are not added to your conversation. Only the `/sharpen` line with your
+  draft is, plus the rewritten prompt once you send it. The rewrite does count toward
+  your usage.
 
 For example, when the conversation is about `jobs/export.py`:
 
